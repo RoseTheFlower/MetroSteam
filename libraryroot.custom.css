@@ -2701,6 +2701,7 @@ button.DialogButton.Primary:hover, button.DialogButton.Primary.gpfocus {
 /* [class*="appdetailsplaysection_Playtime_"] [class*="appdetailsplaysection_PlaytimeIcon_"] svg polyline, [class*="appdetailsplaysection_Playtime_"] [class*="appdetailsplaysection_PlaytimeIcon_"] svg path, [class*="appdetailsplaysection_Playtime_"] [class*="appdetailsplaysection_PlaytimeIconForced_"] svg polyline, [class*="appdetailsplaysection_Playtime_"] [class*="appdetailsplaysection_PlaytimeIconForced_"] svg path */
 ._1aKegVl9_lSdNAyWYZQlr9 ._1GZdosVXnfrf69yU8DWASl svg polyline, ._1aKegVl9_lSdNAyWYZQlr9 ._1GZdosVXnfrf69yU8DWASl svg path, ._1aKegVl9_lSdNAyWYZQlr9 ._1UXbBdCvbg9tyZhc4owO4W svg polyline, ._1aKegVl9_lSdNAyWYZQlr9 ._1UXbBdCvbg9tyZhc4owO4W svg path {
     stroke: rgb(var(--white50));
+	fill: rgb(var(--white50));
 }
 
 /* [class*="appactivityday_PartnerEventMediumImage_Container_"]:hover [class*="appactivityday_PartnerEventMediumImage_Title_"] */
@@ -8784,6 +8785,19 @@ button.DialogButton._1qG6xUlNu-qvdhpSxwed5 {
 
 .v66w8s0IBeRURM9hD5nAw ._1zb2MrzgdBlkpvIFIjM_t {
     color: rgb(var(--white));
+}
+
+._3qDWQGB0rtwM3qpXTb11Q- .zvLq1GUCH3yLuqv_TXBJ1 ._2gGgI00oCzQMaVMNSioK4f {
+    width: 18px;
+    height: 18px;
+}
+
+._3WOeX9PHv29FSw4EKlG77h {
+    background: rgb(var(--focus));
+}
+
+._2TSlFWDDfIzDdGWNXFfeFV._16FZUyKiH6Z7trthKypJwf._2IVd64AHN6R428cgcPqW7M {
+    background: rgb(var(--white20));
 }
 
 /*._1J8umaxlHnD4poewN6r8wp {
