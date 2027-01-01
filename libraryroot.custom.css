@@ -8808,6 +8808,31 @@ button.DialogButton._9hyz-9vyZWQ- {
     color: rgb(var(--white75))
 }
 
+._0QXPdJFkA68- .CYJ1C2fZ7fQ- {
+	color: rgb(var(--white));
+}
+
+._0QXPdJFkA68- .oDEFTUumdv8- {
+    color: rgb(var(--white50));
+}
+
+._0QXPdJFkA68- {
+    background-color: rgb(var(--clientBG));
+}
+
+._0QXPdJFkA68- .K09F10Jw1wQ- {
+    background: rgb(var(--clientBG));
+}
+
+.BpJ261oKuoo-, .I5odaKKuZ2g- {
+    color: rgb(var(--white75));
+}
+
+._0QXPdJFkA68- :where(.SPBgilcrPoU-) {
+    background-color: transparent;
+    border: 1px solid rgb(var(--white12));
+}
+
 /*.sCcf9svgzVo- {
     padding-top: 2px;
     padding-bottom: 2px;
